@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cardápio digital para WhatsApp | Tokanu</title>
+<meta name="claude:search" content="Página de venda de cardápio digital da Tokanu para açaiterias, lanchonetes e docerias de Goiânia. O visitante monta um açaí e vê a mensagem de pedido do WhatsApp se formar na hora. Mostra a Mari Açaí como cliente real, os passos para contratar e as dúvidas comuns.">
+<meta name="description" content="Cardápio digital para açaiterias, lanchonetes e docerias de Goiânia. O cliente monta o pedido e ele chega somado e organizado no seu WhatsApp.">
+<link rel="canonical" href="https://tokanu.com.br/cardapio-digital">
+<meta property="og:title" content="O pedido chega pronto no seu WhatsApp">
+<meta property="og:description" content="Cardápio digital para açaiterias, lanchonetes e docerias de Goiânia. Monte um pedido e veja como chega.">
+<meta property="og:image" content="https://tokanu.com.br/acais-topo.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#22D3EE">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23111A2E'/%3E%3Crect x='10' y='11' width='28' height='7' rx='3.5' fill='%2322D3EE'/%3E%3Crect x='20.5' y='18' width='7' height='20' rx='3.5' fill='%23fff'/%3E%3Ccircle cx='36.5' cy='34.5' r='4.5' fill='%23FFC93C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Cores: ciano e noite são da Tokanu; roxo e amarelo são da Mari Açaí */
+:root{color-scheme:light;--ciano:#22D3EE;--noite:#0A0F1C;--sol:#FFC93C;--roxo:#4A0E6B;--lilas:#F3EAF8;--branco:#fff;--cinza:#465066}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--branco);color:var(--noite);font:17px/1.55 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight","Helvetica Neue",Arial,sans-serif;line-height:1.02;letter-spacing:-.03em;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,6.6vw,88px);font-weight:800}
+h2{font-size:clamp(34px,4.6vw,60px);font-weight:800}
+h3{font-size:23px;font-weight:700;line-height:1.15;letter-spacing:-.015em}
+p{margin:0;max-width:60ch}a{color:inherit}img,video{display:block;max-width:100%}[hidden]{display:none!important}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 26px;border-radius:14px;background:var(--noite);color:#fff;font-weight:600;text-decoration:none}
+.b:hover{background:#1c2740}.sol{background:var(--sol);color:var(--noite)}.sol:hover{background:#ffd869}
+:focus-visible{outline:3px solid var(--noite);outline-offset:3px}
+.esc :focus-visible{outline-color:var(--sol)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.topo{background:var(--ciano)}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{display:flex;gap:10px;align-items:center;font:700 22px "Inter Tight",sans-serif;letter-spacing:-.03em;text-decoration:none;min-height:44px}
+header nav{display:flex;gap:28px}header nav a{font-weight:500;text-decoration:none;min-height:44px;display:flex;align-items:center}header nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:56px;align-items:center;padding:28px 0 84px}
+.hero .txt p{font-size:20px;margin:24px 0 30px;max-width:36ch}
+.demo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:end}
+.loja{background:#fff;border-radius:26px;overflow:hidden;color:#2b0840;z-index:1}
+.loja>img{width:100%;height:118px;object-fit:cover}
+.loja .c{padding:18px 18px 20px}
+.loja h2{font-size:25px;letter-spacing:-.02em;color:var(--roxo)}
+fieldset{border:0;margin:14px 0 0;padding:0}legend{padding:0;font-weight:600;font-size:15px;margin-bottom:8px}
+.tam,.add{display:grid;gap:7px;grid-template-columns:repeat(3,minmax(0,1fr))}.add{grid-template-columns:repeat(2,minmax(0,1fr))}
+.loja label{position:relative;display:flex;align-items:center;min-height:44px;padding:5px 11px;border:2px solid #dccbe6;border-radius:11px;font-size:14px;font-weight:500;line-height:1.2;cursor:pointer}
+.tam label{flex-direction:column;justify-content:center;font-weight:600}.tam small{font-weight:400;font-size:13px}
+.loja input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;width:100%;height:100%}
+.loja label:hover{border-color:var(--roxo)}
+.tam label:has(:checked){background:var(--roxo);border-color:var(--roxo);color:#fff}
+.add label:has(:checked){background:var(--lilas);border-color:var(--roxo)}
+.add b{margin-left:auto;padding-left:4px;font-size:13px;font-weight:600;color:#146c36}.add b.x{color:#98430a}
+.loja label:has(:focus-visible){outline:3px solid var(--noite);outline-offset:2px}
+.zap{background:#efe7dd;border-radius:0 26px 26px 0;padding:18px 16px 20px 18px;margin-bottom:26px}
+.zap .t{font-size:14px;font-weight:600;margin-bottom:12px}
+.msg{background:#fff;border-radius:4px 14px 14px 14px;padding:12px 14px;font-size:14.5px;line-height:1.5}
+.msg ul{list-style:none;margin:2px 0 8px;padding:0}.msg p+p{margin-top:2px}.msg .tot{font-weight:600;border-top:1px dashed #b9b2a8;padding-top:8px;margin-top:8px}
+.nota{grid-column:1/-1;font-size:14px;margin-top:14px}
+@media(max-width:1080px){.hero{grid-template-columns:minmax(0,1fr);gap:40px}.hero .txt p{max-width:46ch}.demo{max-width:680px}}
+@media(max-width:600px){header nav{display:none}.hero{padding:12px 0 56px}.hero .txt p{font-size:18px;margin:18px 0 24px}.demo{grid-template-columns:minmax(0,1fr)}.zap{border-radius:0 0 26px 26px;margin:0 12px}.hero .b{width:100%}}
+</style>
+<div class="topo"><div class="w">
+<header>
+<a class="logo" href="https://tokanu.com.br/" aria-label="Tokanu, página inicial"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#111A2E"/><rect x="10" y="11" width="28" height="7" rx="3.5" fill="#22D3EE"/><rect x="20.5" y="18" width="7" height="20" rx="3.5" fill="#F8FAFC"/><circle cx="36.5" cy="34.5" r="4.5" fill="#FFC93C"/></svg>tokanu</a>
+<nav aria-label="Seções"><a href="#mari">Quem usa</a><a href="#como">Como funciona</a><a href="#duvidas">Dúvidas</a></nav>
+</header>
+<main id="inicio" class="hero">
+<div class="txt">
+<h1>O pedido chega pronto no seu WhatsApp</h1>
+<p>Cardápio digital para açaiterias, lanchonetes e docerias de Goiânia. O cliente monta, o cardápio soma e você só prepara.</p>
+<a class="b" data-zap="Oi, Tokanu! Vi a página do cardápio digital e quero uma amostra com 5 itens da minha loja.">Quero uma amostra da minha loja</a>
+</div>
+<div class="demo">
+<form class="loja" id="demo">
+<img src="acais-topo.jpg" width="636" height="330" alt="Copos de açaí com uva, granola, leite em pó e confeitos">
+<div class="c"><h2>Monte um açaí</h2>
+<fieldset><legend>Tamanho</legend><div class="tam" id="tam"></div></fieldset>
+<fieldset><legend id="gr">Adicionais</legend><div class="add" id="add"></div></fieldset></div>
+</form>
+<div class="zap" aria-live="polite"><p class="t">O que a loja recebe</p><div class="msg" id="msg"></div></div>
+<p class="nota">Versão reduzida do cardápio da Mari Açaí. Nada é enviado, e o endereço é só um exemplo.</p>
+</div>
+</main></div></div>
+
+<style>
+.antes{padding:104px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
+.antes p{margin-top:20px;font-size:19px;color:var(--cinza);max-width:44ch}
+.papo{background:#efe7dd;border-radius:26px;padding:26px 22px;display:flex;flex-direction:column;gap:7px}
+.papo span{background:#fff;border-radius:4px 13px 13px 13px;padding:8px 13px;font-size:15.5px;max-width:82%;width:fit-content}
+.papo .eu{align-self:flex-end;background:#d8f5cc;border-radius:13px 4px 13px 13px}
+.papo small{font-size:14px;color:#544c43;margin-top:8px}
+@media(max-width:860px){.antes{grid-template-columns:minmax(0,1fr);gap:36px;padding:72px 0}}
+</style>
+<section class="w antes">
+<div><h2>Quantas mensagens custa um açaí?</h2>
+<p>Tamanho, adicional, preço, endereço, troco. Cada pedido vira uma conversa, e no horário de pico são várias ao mesmo tempo.</p>
+<p>É aí que o adicional sai sem cobrar e o pedido sai errado. Com o cardápio, as perguntas já vêm respondidas.</p></div>
+<div class="papo"><span>oi, tem açaí?</span><span class="eu">Oi! Tem sim. Qual tamanho?</span><span>quais tem?</span><span class="eu">300, 400 e 500 ml</span><span>quanto é o de 400?</span><span class="eu">R$ 20 com 3 adicionais</span><span>quais adicionais tem?</span><span class="eu">Vou te mandar a lista</span><span>coloca nutella tb</span><span>vcs entregam?</span><small>Exemplo de conversa, para ilustrar.</small></div>
+</section>
+
+<style>
+.mari{background:var(--roxo);color:#fff}
+.mari .g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:64px;align-items:center;padding:0}
+.mari .fot{align-self:stretch;margin-left:calc((100vw - min(1200px,100vw - 40px))/-2);min-height:560px;position:relative}
+.mari .fot img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.mari .fot video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#23052f}
+.mari .d{padding:88px 0}
+.mari .d>p{font-size:19px;margin:20px 0 0;color:#eadcf2}
+.mari ul{margin:26px 0 32px;padding:0;list-style:none}.mari li{padding:13px 0;border-top:1px solid #7d4a99}.mari li:last-child{border-bottom:1px solid #7d4a99}
+@media(max-width:860px){.mari .g{grid-template-columns:minmax(0,1fr);gap:0}.mari .fot{margin:0 -20px;min-height:0;aspect-ratio:636/520}.mari .fot.v{aspect-ratio:4/5}.mari .d{padding:48px 0 72px}.mari .b{width:100%}}
+</style>
+<section class="mari esc" id="mari"><div class="w g">
+<div class="fot"><img src="fachada.jpg" width="636" height="520" loading="lazy" alt="Fachada roxa e amarela da Mari Açaí e Sorveteria, com mesas na calçada">
+<!-- Vídeo da Mari: salve como mari.mp4 nesta pasta e ele aparece sozinho no lugar da foto -->
+<video id="video" src="mari.mp4" controls playsinline preload="metadata" hidden aria-label="Depoimento da dona da Mari Açaí"></video></div>
+<div class="d"><h2>A Mari Açaí já recebe pedidos assim</h2>
+<p>A Mari Açaí e Sorveteria fica em São Salvador do Tocantins e usa o cardápio no dia a dia. Ele foi feito com as cores, as fotos e a história da loja.</p>
+<ul><li>Conta os adicionais grátis e soma os extras</li><li>Separa delivery e retirada no balcão</li><li>Pergunta se o pagamento é Pix, cartão ou dinheiro</li><li>Avisa quando a loja está fechada e a que horas abre</li></ul>
+<a class="b sol" href="https://mariacai.tokanu.com.br/" target="_blank" rel="noopener noreferrer">Abrir o cardápio da Mari</a></div>
+</div></section>
+
+<style>
+.como{padding:104px 0}
+.como ol{list-style:none;counter-reset:n;margin:52px 0 0;padding:0}
+.como li{counter-increment:n;display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1.3fr);gap:24px;align-items:baseline;padding:28px 0;border-top:2px solid var(--noite)}
+.como li::before{content:counter(n);font:800 64px/.8 "Inter Tight",sans-serif;letter-spacing:-.04em}
+.como h3{font-size:28px}.como li p{color:var(--cinza)}
+.como .b{margin-top:20px}
+@media(max-width:760px){.como{padding:72px 0}.como ol{margin-top:36px}.como li{grid-template-columns:52px minmax(0,1fr);gap:10px 12px}.como li::before{font-size:46px}.como h3{font-size:23px}.como li p{grid-column:2}.como .b{width:100%}}
+</style>
+<section class="w como" id="como"><h2>Você manda o cardápio, a gente monta</h2>
+<ol>
+<li><h3>Você manda 5 itens</h3><p>Pode ser foto do cardápio de papel ou a lista que você já usa no WhatsApp. Com isso a gente monta uma amostra da sua loja.</p></li>
+<li><h3>Você testa no celular</h3><p>Faça um pedido como se fosse cliente e veja como ele chega. Se gostar, a gente combina o valor e completa o resto.</p></li>
+<li><h3>Você divulga o link</h3><p>Coloque no perfil do Instagram, na mensagem de saudação do WhatsApp e num QR code no balcão.</p></li>
+</ol>
+<a class="b" data-zap="Oi, Tokanu! Quero mandar 5 itens do meu cardápio para ver uma amostra.">Mandar meus 5 itens</a></section>
+
+<style>
+.duv{background:#eafafd}.duv .g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;padding:96px 0}
+details{border-top:1px solid #8fb9c4}details:last-child{border-bottom:1px solid #8fb9c4}
+summary{display:flex;justify-content:space-between;gap:20px;align-items:center;cursor:pointer;list-style:none;padding:18px 0;font:700 21px/1.25 "Inter Tight",sans-serif}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:28px;font-weight:600;line-height:1}details[open] summary::after{content:"\2212"}
+details p{padding:0 40px 22px 0;color:#33405a}
+.fim{background:var(--noite);color:#fff;padding:100px 0 44px}
+.fim .g{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:end}
+.fim h2{font-size:clamp(40px,6vw,80px)}.fim .g p{color:#c4cede;margin-bottom:24px;font-size:19px}
+footer{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:84px;padding-top:24px;border-top:1px solid #2b3650;color:#c4cede;font-size:15px}footer a{min-height:44px;display:flex;align-items:center}footer span{min-height:44px;display:flex;align-items:center;margin-right:auto}
+.fixo{display:none}
+@media(max-width:760px){.duv .g,.fim .g{grid-template-columns:minmax(0,1fr);gap:32px}.duv .g{padding:72px 0}.fim{padding:72px 0 104px}.fim .b{width:100%}footer{margin-top:52px}
+.fixo{display:flex;position:fixed;left:16px;right:16px;bottom:14px;z-index:5;background:#0f7a3d;box-shadow:0 0 0 3px #fff;transform:translateY(120px);visibility:hidden;transition:transform .25s,visibility .25s}.fixo.on{transform:none;visibility:visible}}
+</style>
+<section class="duv" id="duvidas"><div class="w g"><h2>Antes de você perguntar</h2><div>
+<details open><summary>Quanto custa?</summary><p>Depende de quantos itens e opções o seu cardápio tem. Você vê a amostra, recebe o valor fechado e só então decide.</p></details>
+<details><summary>Meu cliente precisa baixar aplicativo?</summary><p>Não. Ele toca no link, o cardápio abre no navegador do celular e o pedido segue para o WhatsApp da loja.</p></details>
+<details><summary>E quando eu mudar um preço?</summary><p>Você manda uma mensagem com o preço novo e a gente altera no cardápio.</p></details>
+<details><summary>Já vendo por aplicativo de entrega. Serve para mim?</summary><p>Serve, os dois podem funcionar juntos. O cardápio atende quem já chama a sua loja direto no WhatsApp.</p></details>
+<details><summary>Como eu recebo o pagamento?</summary><p>Do jeito que já recebe hoje. O cliente informa se vai pagar com Pix, cartão ou dinheiro, e a cobrança continua com você.</p></details>
+</div></div></section>
+
+<section class="fim esc"><div class="w"><div class="g"><h2>Veja sua loja funcionando antes de decidir</h2>
+<div><p>Mande 5 itens pelo WhatsApp. Quem responde é quem vai montar o seu cardápio.</p>
+<a class="b sol" data-zap="Oi, Tokanu! Quero ver uma amostra do cardápio digital com 5 itens da minha loja.">Pedir minha amostra</a></div></div>
+<footer><span>Tokanu, sites e sistemas</span><a data-zap="Oi, Tokanu! Vi a página do cardápio digital.">(63) 99215-3978</a><a href="https://www.instagram.com/tokanu_s/" target="_blank" rel="noopener noreferrer">@tokanu_s</a><a href="https://tokanu.com.br/">tokanu.com.br</a></footer></div></section>
+<a class="b fixo" id="fixo" data-zap="Oi, Tokanu! Vi a página do cardápio digital e quero uma amostra da minha loja.">Pedir amostra no WhatsApp</a>
+
+<script>
+{
+// Número do WhatsApp da Tokanu: troque só aqui
+const ZAP='5563992153978';
+for(const a of document.querySelectorAll('[data-zap]')){a.href='https://wa.me/'+ZAP+'?text='+encodeURIComponent(a.dataset.zap);a.target='_blank';a.rel='noopener noreferrer'}
+
+// Demonstração: tamanhos [nome, preço, adicionais grátis] e valor do extra
+const T=[['300 ml',18,3],['400 ml',20,3],['500 ml',24,4]],EXTRA=3;
+const A=['Granola','Banana','Ninho','Nutella','Paçoca','Uva'];
+let tam=1,sel=['Granola','Banana','Ninho','Nutella'];
+const $=i=>document.getElementById(i),rs=v=>'R$ '+v.toFixed(2).replace('.',',');
+$('tam').innerHTML=T.map((t,i)=>`<label><input type="radio" name="t" value="${i}" ${i===tam?'checked':''}>${t[0]}<small>R$ ${t[1]}</small></label>`).join('');
+$('add').innerHTML=A.map(a=>`<label><input type="checkbox" value="${a}" ${sel.includes(a)?'checked':''}>${a}<b></b></label>`).join('');
+const pinta=()=>{
+  const [n,p,g]=T[tam],ex=Math.max(0,sel.length-g);
+  $('gr').textContent=`Adicionais (${g} grátis)`;
+  for(const c of $('add').querySelectorAll('input')){const k=sel.indexOf(c.value),b=c.parentNode.querySelector('b');b.textContent=k<0?'':k<g?'grátis':'+R$ '+EXTRA;b.className=k>=g?'x':''}
+  $('msg').innerHTML=`<p><strong>Novo pedido</strong></p><p>1x Açaí ${n}, ${rs(p)}</p><ul>${sel.map((s,i)=>`<li>+ ${s} (${i<g?'grátis':rs(EXTRA)})</li>`).join('')||'<li>Sem adicionais</li>'}</ul><p>Delivery: Rua das Flores, 120</p><p>Pagamento: Pix</p><p class="tot">Total: ${rs(p+ex*EXTRA)}</p>`;
+};
+$('demo').addEventListener('submit',e=>e.preventDefault());
+$('demo').addEventListener('change',e=>{const c=e.target;if(c.type==='radio')tam=+c.value;else sel=c.checked?[...sel,c.value]:sel.filter(s=>s!==c.value);pinta()});
+pinta();
+
+// O vídeo só aparece se o arquivo mari.mp4 existir
+const v=$('video'),mostra=()=>{v.hidden=false;v.parentNode.classList.add('v')};
+v.readyState>0?mostra():v.addEventListener('loadedmetadata',mostra);
+
+// Botão fixo no celular: aparece depois do topo
+const olho=new IntersectionObserver(([e])=>$('fixo').classList.toggle('on',!e.isIntersecting));
+olho.observe(document.querySelector('.hero .b'));
+}
+</script>
+</body>
+</html>
